@@ -1,0 +1,8 @@
+uploads/*.jpg
+uploads/*.jpeg
+uploads/*.png
+!uploads/.gitkeep
+!uploads/default-foto.png
+uploads/qr/*
+!uploads/qr/.gitkeep
+!assets/logo.png
